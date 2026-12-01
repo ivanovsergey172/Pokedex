@@ -8,7 +8,7 @@
 
     <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body onload="fetchPokemon()">
     <nav>
 
     </nav>
@@ -19,11 +19,23 @@
         </div>
     </header>
 
-    <div>
-        <main>
+    <main>
+        <div class="pokemon_gallery" id="pokemon_gallery">
 
-        </main>
-    </div>
+        </div>
+    </main>
+
+    <dialog id="pokemonDialog" class="pokemon_dialog" onclick="closePokemonDialog()">
+        <div class="dialog-box" onclick="event.stopPropagation()">
+            <div class="dialog-header">
+                <span id="pokemon-dialog-title">Pokemon name</span>
+
+                <button onclick="closePokemonDialog()">✕</button>
+            </div>
+
+            <img id="pokemon-dialog-img" src="" alt="">
+        </div>
+    </dialog>
     
     <footer>
         <a href="https://developer-akademie.com">

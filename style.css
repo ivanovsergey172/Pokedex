@@ -56,3 +56,55 @@ footer {
     color: white;
     font-size: 14px;
 }
+
+.pokemon_gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 40px;
+}
+
+.pokemon_card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 16px;
+    width: 180px;
+    text-align: center;
+}
+
+.pokemon_card button {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.pokemon_card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+.pokemon_card span {
+    display: block;
+    font-size: 20px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.pokemon_dialog {
+    border: none;
+    border-radius: 24px;
+    padding: 32px;
+    background-color: #ffffff;
+}
+
+.pokemon_dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.pokemon_dialog img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+}
