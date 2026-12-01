@@ -24,7 +24,7 @@ function getPokemonTemplate(pokemon, index) {
         <div class="pokemon_card">
             <button onclick="openPokemon(${index})">
                 <img src="${pokemon.sprites.front_default}" alt="${pokemon.name}">
-
+                <span>#${String(pokemon.id).padStart(3, "0")}</span>
                 <span>${pokemon.name}</span>
             </button>
         </div>
